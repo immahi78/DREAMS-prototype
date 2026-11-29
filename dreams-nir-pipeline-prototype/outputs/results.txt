@@ -1,0 +1,20 @@
+PROTOTYPE RESULTS ON SIMULATED NIR IMAGES (NOT DREAMS DATA)
+
+image 384x384, 450 stars, 40 injected transients (m=15.5-21.5), 14 cosmic-ray hits, 120 hot pixels
+new epoch seeing 3.3 px vs reference 2.6 px, transparency 0.92 (recovered scale 0.920)
+
+Method                                   found/40   false candidates
+naive (global sigma, counts, no flags)      35      224
+variance-aware SNR, all candidates          40      12
+variance-aware SNR + quality flags          39      0
+
+Completeness by injected magnitude (n, aware+flags found, naive found)
+  m 15-17: n=10, aware=10, naive=10
+  m 17-18.5: n=10, aware=9, naive=10
+  m 18.5-19.5: n=6, aware=6, naive=6
+  m 19.5-20.5: n=7, aware=7, naive=7
+  m 20.5-21.6: n=7, aware=7, naive=2
+
+False candidates by flag (all variance-aware candidates):
+flag
+cosmic-ray-like (too sharp)    12
